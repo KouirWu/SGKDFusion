@@ -1,0 +1,18 @@
+from pathlib import Path
+
+
+SGKDFUSION_DIR = Path(__file__).resolve().parent
+WORKSPACE_DIR = SGKDFUSION_DIR.parent
+
+MEDICAL_SOURCE_DIR = WORKSPACE_DIR / "source image medical"
+MEDICAL_SOURCE_1_DIR = MEDICAL_SOURCE_DIR / "1"
+MEDICAL_SOURCE_2_DIR = MEDICAL_SOURCE_DIR / "2"
+
+CHECKPOINT_DIR = SGKDFUSION_DIR / "checkpoints"
+MEDICAL_CHECKPOINT_DIR = CHECKPOINT_DIR / "medical"
+SENSITIVITY_CHECKPOINT_DIR = CHECKPOINT_DIR / "sensitivity"
+
+OUTPUT_DIR = SGKDFUSION_DIR / "outputs"
+MEDICAL_OUTPUT_DIR = OUTPUT_DIR / "kd_contrastive_med_results"
+SENSITIVITY_OUTPUT_DIR = OUTPUT_DIR / "sensitivity_fusion"
+CROPPED_MEDICAL_OUTPUT_DIR = OUTPUT_DIR / "cropped_medical_images"

@@ -1,0 +1,11 @@
+torch
+torchvision
+timm
+einops
+numpy
+Pillow
+scikit-image
+PyWavelets
+opencv-python
+packaging
+tqdm
